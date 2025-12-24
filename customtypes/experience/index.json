@@ -1,0 +1,78 @@
+{
+    "id": "experience",
+    "label": "Experience",
+    "repeatable": true,
+    "status": true,
+    "format": "custom",
+    "json": {
+        "Main": {
+            "job_title": {
+                "type": "Text",
+                "config": {
+                    "label": "Job Title",
+                    "placeholder": "Senior Developer"
+                }
+            },
+            "company": {
+                "type": "Text",
+                "config": {
+                    "label": "Company",
+                    "placeholder": "Company Name"
+                }
+            },
+            "employment_type": {
+                "type": "Select",
+                "config": {
+                    "label": "Employment Type",
+                    "placeholder": "Select type",
+                    "options": ["Full-time", "Part-time", "Contract", "Freelance", "Internship"]
+                }
+            },
+            "location": {
+                "type": "Text",
+                "config": {
+                    "label": "Location",
+                    "placeholder": "City, Country"
+                }
+            },
+            "start_date": {
+                "type": "Text",
+                "config": {
+                    "label": "Start Date",
+                    "placeholder": "Jan 2023"
+                }
+            },
+            "end_date": {
+                "type": "Text",
+                "config": {
+                    "label": "End Date",
+                    "placeholder": "Present"
+                }
+            },
+            "description": {
+                "type": "StructuredText",
+                "config": {
+                    "label": "Description",
+                    "placeholder": "What did you do?",
+                    "allowTargetBlank": true,
+                    "multi": "paragraph"
+                }
+            },
+            "skills": {
+                "type": "Group",
+                "config": {
+                    "label": "Skills Used",
+                    "fields": {
+                        "skill_name": {
+                            "type": "Text",
+                            "config": {
+                                "label": "Skill",
+                                "placeholder": "React"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

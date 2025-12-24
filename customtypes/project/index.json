@@ -1,0 +1,91 @@
+{
+    "id": "project",
+    "label": "Project",
+    "repeatable": true,
+    "status": true,
+    "format": "custom",
+    "json": {
+        "Main": {
+            "title": {
+                "type": "Text",
+                "config": {
+                    "label": "Project Title",
+                    "placeholder": "Learnify – Learning Platform"
+                }
+            },
+            "short_description": {
+                "type": "StructuredText",
+                "config": {
+                    "label": "Short Description",
+                    "placeholder": "A full-stack learning platform with course enrollment...",
+                    "allowTargetBlank": false,
+                    "single": "paragraph"
+                }
+            },
+            "category": {
+                "type": "Select",
+                "config": {
+                    "label": "Project Category",
+                    "placeholder": "Select a category",
+                    "options": [
+                        "Full Stack",
+                        "Frontend",
+                        "Backend",
+                        "Mobile App",
+                        "Academic Project",
+                        "Personal Project"
+                    ]
+                }
+            },
+            "thumbnail": {
+                "type": "Image",
+                "config": {
+                    "label": "Project Thumbnail",
+                    "constraint": {
+                        "width": 1200,
+                        "height": 630
+                    },
+                    "thumbnails": []
+                }
+            },
+            "tech_stack": {
+                "type": "Group",
+                "config": {
+                    "label": "Tech Stack",
+                    "fields": {
+                        "technology": {
+                            "type": "Text",
+                            "config": {
+                                "label": "Technology",
+                                "placeholder": "Next.js, React, Node.js, etc."
+                            }
+                        }
+                    }
+                }
+            },
+            "github_url": {
+                "type": "Link",
+                "config": {
+                    "label": "GitHub Repository URL",
+                    "placeholder": "https://github.com/username/repo",
+                    "allowTargetBlank": true
+                }
+            },
+            "live_demo_url": {
+                "type": "Link",
+                "config": {
+                    "label": "Live Demo URL (Optional)",
+                    "placeholder": "https://yourproject.com",
+                    "allowTargetBlank": true
+                }
+            },
+            "display_order": {
+                "type": "Number",
+                "config": {
+                    "label": "Display Order",
+                    "placeholder": "1, 2, 3, etc. (lower number = appears first)"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "homepage",
+  "label": "Homepage",
+  "repeatable": false,
+  "status": true,
+  "format": "custom",
+  "json": {
+    "Main": {
+      "headline": {
+        "type": "StructuredText",
+        "config": {
+          "label": "Headline",
+          "placeholder": "Creative Developer",
+          "allowTargetBlank": true,
+          "single": "heading1"
+        }
+      },
+      "subheadline": {
+        "type": "StructuredText",
+        "config": {
+          "label": "Subheadline",
+          "placeholder": "Building immersive experiences...",
+          "allowTargetBlank": true,
+          "single": "paragraph"
+        }
+      },
+      "avatar": {
+        "type": "Image",
+        "config": {
+          "label": "Avatar",
+          "constraint": {
+            "width": 800,
+            "height": 800
+          },
+          "thumbnails": []
+        }
+      },
+      "resume": {
+        "type": "Link",
+        "config": {
+          "label": "Resume PDF",
+          "select": "media"
+        }
+      },
+      "github_link": {
+        "type": "Link",
+        "config": {
+          "label": "GitHub Link",
+          "placeholder": "https://github.com/username"
+        }
+      },
+      "linkedin_link": {
+        "type": "Link",
+        "config": {
+          "label": "LinkedIn Link",
+          "placeholder": "https://linkedin.com/in/username"
+        }
+      },
+      "facebook_link": {
+        "type": "Link",
+        "config": {
+          "label": "Facebook Link",
+          "placeholder": "https://facebook.com/username"
+        }
+      },
+      "twitter_link": {
+        "type": "Link",
+        "config": {
+          "label": "Twitter/X Link",
+          "placeholder": "https://twitter.com/username"
+        }
+      },
+      "email": {
+        "type": "Text",
+        "config": {
+          "label": "Email Address",
+          "placeholder": "your@email.com"
+        }
+      }
+    }
+  }
+}

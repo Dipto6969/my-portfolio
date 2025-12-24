@@ -1,0 +1,34 @@
+{
+  "id": "skill",
+  "label": "Skill",
+  "repeatable": true,
+  "status": true,
+  "format": "custom",
+  "json": {
+    "Main": {
+      "name": {
+        "type": "Text",
+        "config": {
+          "label": "Skill Name",
+          "placeholder": "React, Next.js, etc."
+        }
+      },
+      "category": {
+        "type": "Select",
+        "config": {
+          "label": "Category",
+          "placeholder": "Select a category",
+          "options": ["Frontend", "Backend", "Database", "Tools and Platforms"]
+        }
+      },
+      "icon_image": {
+        "type": "Image",
+        "config": {
+          "label": "Icon (Optional)",
+          "constraint": {},
+          "thumbnails": []
+        }
+      }
+    }
+  }
+}

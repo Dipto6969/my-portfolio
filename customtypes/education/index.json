@@ -1,0 +1,80 @@
+{
+    "id": "education",
+    "label": "Education",
+    "repeatable": true,
+    "status": true,
+    "format": "custom",
+    "json": {
+        "Main": {
+            "institution_name": {
+                "type": "Text",
+                "config": {
+                    "label": "Institution Name",
+                    "placeholder": "University Name"
+                }
+            },
+            "degree": {
+                "type": "Text",
+                "config": {
+                    "label": "Degree",
+                    "placeholder": "Bachelor of Science"
+                }
+            },
+            "field_of_study": {
+                "type": "Text",
+                "config": {
+                    "label": "Field of Study",
+                    "placeholder": "Computer Science"
+                }
+            },
+            "start_date": {
+                "type": "Text",
+                "config": {
+                    "label": "Start Date",
+                    "placeholder": "2019"
+                }
+            },
+            "end_date": {
+                "type": "Text",
+                "config": {
+                    "label": "End Date",
+                    "placeholder": "2023"
+                }
+            },
+            "location": {
+                "type": "Text",
+                "config": {
+                    "label": "Location",
+                    "placeholder": "City, Country"
+                }
+            },
+            "grade": {
+                "type": "Text",
+                "config": {
+                    "label": "Grade/GPA",
+                    "placeholder": "3.8/4.0"
+                }
+            },
+            "description": {
+                "type": "StructuredText",
+                "config": {
+                    "label": "Description",
+                    "placeholder": "Additional details, achievements, etc.",
+                    "allowTargetBlank": true,
+                    "multi": "paragraph"
+                }
+            },
+            "logo": {
+                "type": "Image",
+                "config": {
+                    "label": "Institution Logo",
+                    "constraint": {
+                        "width": 400,
+                        "height": 400
+                    },
+                    "thumbnails": []
+                }
+            }
+        }
+    }
+}
