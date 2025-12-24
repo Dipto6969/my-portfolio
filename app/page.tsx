@@ -21,7 +21,7 @@ export default async function Home() {
     client.getAllByType("project").catch(() => []),
     client.getAllByType("experience", { orderings: { field: "document.first_publication_date", direction: "desc" } }).catch(() => []),
     client.getAllByType("skill").catch(() => []),
-    client.getAllByType("education", { orderings: { field: "document.first_publication_date", direction: "desc" } }).catch(() => []),
+    client.getAllByType("education" as any, { orderings: { field: "document.first_publication_date", direction: "desc" } }).catch(() => []),
   ]);
 
   // Sort projects by display_order (lower number = appears first)

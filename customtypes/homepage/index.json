@@ -76,6 +76,23 @@
           "label": "Email Address",
           "placeholder": "your@email.com"
         }
+      },
+      "about_heading": {
+        "type": "StructuredText",
+        "config": {
+          "label": "About Heading",
+          "placeholder": "About Me",
+          "allowTargetBlank": true,
+          "single": "heading2"
+        }
+      },
+      "about_text": {
+        "type": "StructuredText",
+        "config": {
+          "label": "About Text",
+          "placeholder": "Tell your story...",
+          "allowTargetBlank": true
+        }
       }
     }
   }

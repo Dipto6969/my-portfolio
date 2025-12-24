@@ -181,6 +181,28 @@ interface HomepageDocumentData {
    * - **Documentation**: https://prismic.io/docs/fields/link-to-media
    */
   resume: prismic.LinkToMediaField<prismic.FieldState, never>;
+
+  /**
+   * About Heading field in *Homepage*
+   *
+   * - **Field Type**: Rich Text
+   * - **Placeholder**: About Me
+   * - **API ID Path**: homepage.about_heading
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/rich-text
+   */
+  about_heading: prismic.RichTextField;
+
+  /**
+   * About Text field in *Homepage*
+   *
+   * - **Field Type**: Rich Text
+   * - **Placeholder**: Tell your story...
+   * - **API ID Path**: homepage.about_text
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/rich-text
+   */
+  about_text: prismic.RichTextField;
 }
 
 /**
@@ -196,6 +218,126 @@ export type HomepageDocument<Lang extends string = string> =
   prismic.PrismicDocumentWithoutUID<
     Simplify<HomepageDocumentData>,
     "homepage",
+    Lang
+  >;
+
+/**
+ * Content for Education documents
+ */
+interface EducationDocumentData {
+  /**
+   * Institution Name field in *Education*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: University Name
+   * - **API ID Path**: education.institution_name
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/key-text
+   */
+  institution_name: prismic.KeyTextField;
+
+  /**
+   * Degree field in *Education*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Bachelor of Science
+   * - **API ID Path**: education.degree
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/key-text
+   */
+  degree: prismic.KeyTextField;
+
+  /**
+   * Field of Study field in *Education*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: Computer Science
+   * - **API ID Path**: education.field_of_study
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/key-text
+   */
+  field_of_study: prismic.KeyTextField;
+
+  /**
+   * Start Date field in *Education*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: 2019
+   * - **API ID Path**: education.start_date
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/key-text
+   */
+  start_date: prismic.KeyTextField;
+
+  /**
+   * End Date field in *Education*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: 2023
+   * - **API ID Path**: education.end_date
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/key-text
+   */
+  end_date: prismic.KeyTextField;
+
+  /**
+   * Location field in *Education*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: City, Country
+   * - **API ID Path**: education.location
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/key-text
+   */
+  location: prismic.KeyTextField;
+
+  /**
+   * Grade/GPA field in *Education*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: 3.8/4.0
+   * - **API ID Path**: education.grade
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/key-text
+   */
+  grade: prismic.KeyTextField;
+
+  /**
+   * Description field in *Education*
+   *
+   * - **Field Type**: Rich Text
+   * - **Placeholder**: Additional details, achievements, etc.
+   * - **API ID Path**: education.description
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/rich-text
+   */
+  description: prismic.RichTextField;
+
+  /**
+   * Institution Logo field in *Education*
+   *
+   * - **Field Type**: Image
+   * - **Placeholder**: *None*
+   * - **API ID Path**: education.logo
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/fields/image
+   */
+  logo: prismic.ImageField<never>;
+}
+
+/**
+ * Education document from Prismic
+ *
+ * - **API ID**: `education`
+ * - **Repeatable**: `true`
+ * - **Documentation**: https://prismic.io/docs/content-modeling
+ *
+ * @typeParam Lang - Language API ID of the document.
+ */
+export type EducationDocument<Lang extends string = string> =
+  prismic.PrismicDocumentWithUID<
+    Simplify<EducationDocumentData>,
+    "education",
     Lang
   >;
 
@@ -331,7 +473,8 @@ export type AllDocumentTypes =
   | ExperienceDocument
   | HomepageDocument
   | ProjectDocument
-  | SkillDocument;
+  | SkillDocument
+  | EducationDocument;
 
 declare module "@prismicio/client" {
   interface CreateClient {
